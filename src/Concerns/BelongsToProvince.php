@@ -37,7 +37,7 @@ trait BelongsToProvince
     }
 
     /**
-     * @phpstan-param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
+     * @param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
      */
     public function scopeWhereProvinceCode(
         mixed $query,
@@ -55,7 +55,7 @@ trait BelongsToProvince
     }
 
     /**
-     * @phpstan-param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
+     * @param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
      */
     public function scopeWhereProvinceCodeNot(
         mixed $query,

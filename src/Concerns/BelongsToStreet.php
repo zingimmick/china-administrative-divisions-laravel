@@ -37,7 +37,7 @@ trait BelongsToStreet
     }
 
     /**
-     * @phpstan-param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
+     * @param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
      */
     public function scopeWhereStreetCode(
         mixed $query,
@@ -55,7 +55,7 @@ trait BelongsToStreet
     }
 
     /**
-     * @phpstan-param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
+     * @param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
      */
     public function scopeWhereStreetCodeNot(
         mixed $query,

@@ -37,7 +37,7 @@ trait BelongsToCity
     }
 
     /**
-     * @phpstan-param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
+     * @param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
      */
     public function scopeWhereCityCode(
         mixed $query,
@@ -55,7 +55,7 @@ trait BelongsToCity
     }
 
     /**
-     * @phpstan-param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
+     * @param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
      */
     public function scopeWhereCityCodeNot(
         mixed $query,

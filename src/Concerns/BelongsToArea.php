@@ -37,7 +37,7 @@ trait BelongsToArea
     }
 
     /**
-     * @phpstan-param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
+     * @param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
      */
     public function scopeWhereAreaCode(
         mixed $query,
@@ -55,7 +55,7 @@ trait BelongsToArea
     }
 
     /**
-     * @phpstan-param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
+     * @param static|\Illuminate\Database\Eloquent\Builder|\Illuminate\Database\Query\Builder $query
      */
     public function scopeWhereAreaCodeNot(
         mixed $query,
