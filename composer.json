@@ -60,8 +60,8 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "2.x-dev"
-    },
+            "dev-master": "4.x-dev"
+        },
         "laravel": {
             "providers": [
                 "Zing\\ChinaAdministrativeDivisions\\ChinaAdministrativeDivisionsServiceProvider"
